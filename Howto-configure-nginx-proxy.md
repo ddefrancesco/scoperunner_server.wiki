@@ -18,7 +18,8 @@ On Ubuntu:
 
 - `sudo nano reverse-proxy.conf`
 
-`server {
+```
+server {
  listen 80;
 
  access_log /var/log/nginx/reverse-access.log;
@@ -30,7 +31,8 @@ location / {
  proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
  proxy_set_header X-Forwarded-Proto $scheme;
  }
-}`
+}
+```
 
 - `sudo ln -s /etc/nginx/sites-available/reverse-proxy.conf /etc/nginx/sites-enabled/reverse-proxy.conf`
 
