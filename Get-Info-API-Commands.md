@@ -2,7 +2,7 @@
 
 Items:
 
-        InfoAltitude          Info = "altitude"
+    InfoAltitude          Info = "altitude"
 	InfoLTT               Info = "ltt"
 	InfoBrighterMagLimit  Info = "browse_bml"
 	InfoCurrentDate       Info = "current_date"
