@@ -1,6 +1,2 @@
+**Author**: _**Daniele De Francesco**_ **2024**
 
-***
-
-                                                  **Author** _Daniele De Francesco_ **2024**
-
-***
